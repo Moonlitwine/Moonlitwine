@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" fill="none">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#142236"/>
+    </linearGradient>
+    <linearGradient id="accentBarDark" x1="0" y1="0" x2="0" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="gridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClipDark">
+      <rect x="0.5" y="0.5" width="899" height="189" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipDark)">
+    <rect width="900" height="190" fill="url(#bgDark)"/>
+    <rect x="520" y="0" width="380" height="190" fill="url(#gridDark)"/>
+
+    <!-- Left accent strip -->
+    <rect x="0" y="0" width="6" height="190" fill="url(#accentBarDark)"/>
+
+    <!-- Minimal geometric multimodal / spatial alignment motif -->
+    <g opacity="0.95">
+      <circle cx="755" cy="96" r="62" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="755" cy="96" r="40" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1.2"/>
+
+      <rect x="702" y="54" width="76" height="58" rx="6" fill="#3b82f6" fill-opacity="0.1" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.4"/>
+      <rect x="732" y="76" width="76" height="58" rx="6" fill="#38bdf8" fill-opacity="0.1" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="5 3"/>
+
+      <path d="M702 66 V54 H714 M766 54 H778 V66 M702 100 V112 H714 M766 112 H778 V100" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/>
+
+      <circle cx="652" cy="64" r="4.5" fill="#60a5fa" fill-opacity="0.85"/>
+      <circle cx="636" cy="122" r="3.5" fill="#38bdf8" fill-opacity="0.8"/>
+      <circle cx="832" cy="58" r="3.5" fill="#7dd3fc" fill-opacity="0.8"/>
+      <line x1="656" y1="66" x2="702" y2="82" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <line x1="640" y1="120" x2="732" y2="106" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <line x1="828" y1="61" x2="778" y2="78" stroke="#94a3b8" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="3 3"/>
+    </g>
+
+    <!-- Kicker pill -->
+    <rect x="38" y="30" width="346" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <circle cx="52" cy="42" r="3.5" fill="#38bdf8"/>
+    <text x="63" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#7dd3fc">CASIA · ZIDONG TAICHU LARGE MODEL CENTER</text>
+
+    <!-- Name with cross-platform safe spacing -->
+    <text x="38" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f1f5f9">Yueqi Zhu<tspan dx="14" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="500" fill="#94a3b8">朱月琪</tspan></text>
+
+    <!-- Research direction subtitle -->
+    <text x="38" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Large Language Models&#160;&#160;·&#160;&#160;Computer Vision&#160;&#160;·&#160;&#160;Multimodal AI</text>
+
+    <!-- Venue highlight line -->
+    <text x="38" y="162" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">AAAI '27&#160;&#160;/&#160;&#160;ACM MM '26&#160;&#160;/&#160;&#160;ACL '26&#160;&#160;/&#160;&#160;ICMR '26&#160;&#160;/&#160;&#160;ICPR '26</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="189" rx="14" stroke="#30363d" stroke-width="1"/>
+</svg>
