@@ -89,32 +89,32 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 ### ✦ Selected Publications
 
 **1. Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment**
-<br />![AAAI 2027](https://img.shields.io/badge/AAAI_2027-CCF--A-18181b?style=flat-square) ![1st Author](https://img.shields.io/badge/1st_Author-3f3f46?style=flat-square) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-52525b?style=flat-square)](https://openreview.net/forum?id=4u7sPtRVeM) [![arXiv](https://img.shields.io/badge/arXiv-2609.18133-52525b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.18133) ![Code](https://img.shields.io/badge/Code-Coming_Soon-71717a?style=flat-square&logo=github&logoColor=white)
+<br />![AAAI 2027](https://img.shields.io/badge/AAAI_2027-CCF--A-3b6fb6?style=flat-square&labelColor=224473) ![1st Author](https://img.shields.io/badge/1st_Author-c86d51?style=flat-square) [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-9e3b46?style=flat-square&labelColor=752831)](https://openreview.net/forum?id=4u7sPtRVeM) [![arXiv](https://img.shields.io/badge/arXiv-2609.18133-c0392b?style=flat-square&labelColor=8e281d&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.18133) ![Code](https://img.shields.io/badge/Code-Coming_Soon-7b8794?style=flat-square&labelColor=52606d&logo=github&logoColor=white)
 <br /><sub>**Yueqi Zhu**, Qi Ming, Guo Cheng, Yongkang Zhang, Feiran Liu, Juan Fang, Jiahuan Zhou, Jiangmeng Li, Yuhan Zhang</sub>
 > Proposes **CamoShift**, a stealthy physical adversarial attack framework targeting visible-infrared (RGB-IR) object detectors via semantic camouflage and object-level spatial decoupling.
 
 **2. HSS-Net: Hybrid State Space Modeling for Efficient Unified Adverse Weather Restoration**
-<br />![ACM ICMR 2026](https://img.shields.io/badge/ACM_ICMR_2026-CCF--B-27272a?style=flat-square) ![1st Author](https://img.shields.io/badge/1st_Author-3f3f46?style=flat-square) [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3805622.3810844-52525b?style=flat-square)](https://doi.org/10.1145/3805622.3810844) [![Code](https://img.shields.io/badge/Code-HSS--Net-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/Moonlitwine/HSS-Net)
+<br />![ACM ICMR 2026](https://img.shields.io/badge/ACM_ICMR_2026-CCF--B-2e86ab?style=flat-square&labelColor=1c5d7a) ![1st Author](https://img.shields.io/badge/1st_Author-c86d51?style=flat-square) [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3805622.3810844-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1145/3805622.3810844) [![Code](https://img.shields.io/badge/Code-HSS--Net-2d3748?style=flat-square&labelColor=1a202c&logo=github&logoColor=white)](https://github.com/Moonlitwine/HSS-Net)
 <br /><sub>**Yueqi Zhu**, Baiwen Zhang, Guo Cheng, Yongkang Zhang, Feiran Liu, Er Cao, Meng Xu</sub>
 > Introduces **HSS-Net**, pairing Mamba-based Hybrid State Space Blocks with a Texture-Aware Gated Module for lightweight, unified restoration across rain, snow, and haze.
 
 **3. MESS: Deep Reasoning and Multimodal Agentic Framework for Evolutionary Survey Synthesis**
-<br />![ACM MM 2026](https://img.shields.io/badge/ACM_MM_2026-CCF--A-18181b?style=flat-square) [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3767308.3835209-52525b?style=flat-square)](https://doi.org/10.1145/3767308.3835209)
+<br />![ACM MM 2026](https://img.shields.io/badge/ACM_MM_2026-CCF--A-7c5ab0?style=flat-square&labelColor=54397d) [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3767308.3835209-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1145/3767308.3835209)
 <br /><sub>Yinqi Liu, Yongkang Zhang, **Yueqi Zhu**, Ruyi Feng, Yutong Shen, Yidong Wang, Cunxiang Wang, Yangning Li, Yinghui Li</sub>
 > Presents **MESS**, a multimodal agentic framework constructing evolutionary paper chains and deep reasoning workflows for automated academic survey synthesis.
 
 **4. SILO-BENCH: A Scalable Environment for Evaluating Distributed Coordination in Multi-Agent LLM Systems**
-<br />![ACL 2026 Main](https://img.shields.io/badge/ACL_2026_Main-CCF--A-18181b?style=flat-square) [![arXiv](https://img.shields.io/badge/arXiv-2603.01045-52525b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.01045) [![Code](https://img.shields.io/badge/Code-silo--bench-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/jwyjohn/acl26-silo-bench)
+<br />![ACL 2026 Main](https://img.shields.io/badge/ACL_2026_Main-CCF--A-2f9370?style=flat-square&labelColor=1f664d) [![arXiv](https://img.shields.io/badge/arXiv-2603.01045-c0392b?style=flat-square&labelColor=8e281d&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.01045) [![Code](https://img.shields.io/badge/Code-silo--bench-2d3748?style=flat-square&labelColor=1a202c&logo=github&logoColor=white)](https://github.com/jwyjohn/acl26-silo-bench)
 <br /><sub>Yuzhe Zhang, Feiran Liu, Yi Shan, Xinyi Huang, Xin Yang, **Yueqi Zhu**, Xuxin Cheng, Cao Liu, Ke Zeng, Terry Jingchen Zhang, Wenyuan Jiang</sub>
 > Builds a 30-task distributed coordination benchmark evaluating communication-to-reasoning bottlenecks in multi-agent LLM systems under information silos.
 
 **5. TGLN-Cascade: A Knowledge Graph Completion Framework Fusing Tanh-Gated Transformer and Cascade Rerankers**
-<br />![ICPR 2026](https://img.shields.io/badge/ICPR_2026-CCF--C-3f3f46?style=flat-square) ![2nd Author](https://img.shields.io/badge/2nd_Author-52525b?style=flat-square)
+<br />![ICPR 2026](https://img.shields.io/badge/ICPR_2026-CCF--C-5b7a94?style=flat-square&labelColor=3e566b) ![2nd Author](https://img.shields.io/badge/2nd_Author-b5895a?style=flat-square)
 <br /><sub>Guo Cheng, **Yueqi Zhu**, Kexin Sun, Yongkang Zhang, Mingxia Gao</sub>
 > Designs a three-stage Knowledge Graph Completion pipeline combining structural recall, semantic reranking, and LLM multi-expert reasoning for long-tail relation prediction.
 
 **6. HEAF-Net with OALoss: A Hybrid Expert Attention Fusion Network for Ordinal Multi-Actuator Time Series Control**
-<br />![ICIC 2026 Oral](https://img.shields.io/badge/ICIC_2026_Oral-CCF--C-3f3f46?style=flat-square)
+<br />![ICIC 2026 Oral](https://img.shields.io/badge/ICIC_2026_Oral-CCF--C-7a6f92?style=flat-square&labelColor=574e6b)
 <br /><sub>Kexin Sun, Guo Cheng, **Yueqi Zhu**, Yuan Chang, Yuanpeng He</sub>
 > Proposes a hybrid multi-expert attention fusion network with physical state injection and Ordinal-Aware Loss for multi-actuator building HVAC time-series control.
 
