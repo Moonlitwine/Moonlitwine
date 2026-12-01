@@ -1,25 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="104" viewBox="0 0 960 104" fill="none">
-  <!-- Card 1: Publications -->
-  <rect x="2" y="4" width="227" height="94" rx="14" fill="#101827" stroke="#223149" stroke-width="1"/>
-  <rect x="22" y="16" width="32" height="3" rx="1.5" fill="#60a5fa"/>
-  <text x="22" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f8fafc">6 Papers</text>
-  <text x="22" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94a3b8">3 CCF-A · 2 First-Author</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92" fill="none">
+  <!-- Borderless editorial metric bar for Dark Mode -->
+  <line x1="0" y1="4" x2="960" y2="4" stroke="#27272a" stroke-width="1"/>
+  <line x1="0" y1="88" x2="960" y2="88" stroke="#27272a" stroke-width="1"/>
 
-  <!-- Card 2: Academic Rank -->
-  <rect x="245" y="4" width="227" height="94" rx="14" fill="#101827" stroke="#223149" stroke-width="1"/>
-  <rect x="265" y="16" width="32" height="3" rx="1.5" fill="#38bdf8"/>
-  <text x="265" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f8fafc">Rank 1 / 56</text>
-  <text x="265" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94a3b8">GPA 3.98 / 4.0 · BJUT CS</text>
+  <line x1="240" y1="20" x2="240" y2="72" stroke="#27272a" stroke-width="1"/>
+  <line x1="480" y1="20" x2="480" y2="72" stroke="#27272a" stroke-width="1"/>
+  <line x1="720" y1="20" x2="720" y2="72" stroke="#27272a" stroke-width="1"/>
 
-  <!-- Card 3: Fellowships & Honors -->
-  <rect x="488" y="4" width="227" height="94" rx="14" fill="#101827" stroke="#223149" stroke-width="1"/>
-  <rect x="508" y="16" width="32" height="3" rx="1.5" fill="#2dd4bf"/>
-  <text x="508" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f8fafc">Top 0.2%</text>
-  <text x="508" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94a3b8">Nat'l · Xiaomi · Tech Star</text>
+  <text x="120" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" fill="#fafafa">6 Papers</text>
+  <text x="120" y="68" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" letter-spacing="0.2" fill="#a1a1aa">3 CCF-A · 2 First-Author</text>
 
-  <!-- Card 4: Competitions -->
-  <rect x="731" y="4" width="227" height="94" rx="14" fill="#101827" stroke="#223149" stroke-width="1"/>
-  <rect x="751" y="16" width="32" height="3" rx="1.5" fill="#f59e0b"/>
-  <text x="751" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f8fafc">2× Nat'l 1st</text>
-  <text x="751" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94a3b8">RoboCup China &amp; RAICOM</text>
+  <text x="360" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" fill="#fafafa">Rank 1 / 56</text>
+  <text x="360" y="68" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" letter-spacing="0.2" fill="#a1a1aa">GPA 3.98 / 4.0 · BJUT CS</text>
+
+  <text x="600" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" fill="#fafafa">Top 0.2%</text>
+  <text x="600" y="68" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" letter-spacing="0.2" fill="#a1a1aa">Nat'l · Xiaomi · Tech Star</text>
+
+  <text x="840" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" fill="#fafafa">2× Nat'l 1st</text>
+  <text x="840" y="68" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" letter-spacing="0.2" fill="#a1a1aa">RoboCup China &amp; RAICOM</text>
 </svg>

@@ -1,100 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" fill="none">
   <defs>
-    <linearGradient id="bgLight" x1="0" y1="0" x2="960" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fcfdff"/>
-      <stop offset="52%" stop-color="#f4f8fd"/>
-      <stop offset="100%" stop-color="#e9f2fc"/>
+    <linearGradient id="topHairLight" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.75"/>
+      <stop offset="32%" stop-color="#a1a1aa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0.25"/>
     </linearGradient>
-    <radialGradient id="moonGlowLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(804 106) rotate(90) scale(108 138)">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#93c5fd" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="moonFillLight" x1="772" y1="54" x2="834" y2="146" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+    <linearGradient id="botHairLight" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#e4e4e7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="ruleLight" x1="44" y1="0" x2="592" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.85"/>
-      <stop offset="75%" stop-color="#cbd5e1" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dotsLight" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#94a3b8" fill-opacity="0.24"/>
-    </pattern>
-    <clipPath id="clipLight">
-      <rect x="0.5" y="0.5" width="959" height="235" rx="18"/>
-    </clipPath>
   </defs>
 
-  <g clip-path="url(#clipLight)">
-    <rect width="960" height="236" fill="url(#bgLight)"/>
-    <rect x="580" y="0" width="380" height="236" fill="url(#dotsLight)"/>
-    <rect x="610" y="0" width="350" height="236" fill="url(#moonGlowLight)"/>
+  <!-- Borderless transparent editorial masthead -->
+  <line x1="0" y1="12" x2="960" y2="12" stroke="url(#topHairLight)" stroke-width="1"/>
 
-    <!-- Subtle top shimmer edge -->
-    <rect x="0" y="0" width="960" height="3" fill="url(#ruleLight)"/>
-
-    <!-- Moonlit Constellation & Cross-Modal Optical Geometry -->
-    <g>
-      <!-- Delicate orbital ellipses -->
-      <ellipse cx="802" cy="112" rx="112" ry="52" transform="rotate(-14 802 112)" stroke="#60a5fa" stroke-opacity="0.26" stroke-width="1.2" stroke-dasharray="3 5"/>
-      <circle cx="802" cy="112" r="76" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
-
-      <!-- Refined crescent moon (subtle nod to Moonlitwine) -->
-      <path d="M816 62 A46 46 0 1 0 854 134 A36 36 0 1 1 816 62 Z" fill="url(#moonFillLight)" stroke="#2563eb" stroke-opacity="0.34" stroke-width="1.2"/>
-
-      <!-- Translucent intersecting optical frames (multimodal RGB-IR motif) -->
-      <rect x="720" y="74" width="76" height="56" rx="8" fill="#ffffff" fill-opacity="0.55" stroke="#3b82f6" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="748" y="96" width="76" height="56" rx="8" fill="#e0f2fe" fill-opacity="0.45" stroke="#0284c7" stroke-opacity="0.44" stroke-width="1.2" stroke-dasharray="4 3"/>
-
-      <!-- Precision optical corner ticks -->
-      <path d="M720 84 V74 H730 M786 74 H796 V84 M720 120 V130 H730 M786 130 H796 V120" stroke="#1d4ed8" stroke-opacity="0.68" stroke-width="1.6" stroke-linecap="round"/>
-
-      <!-- Constellation nodes & filaments -->
-      <line x1="686" y1="62" x2="720" y2="86" stroke="#64748b" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="2.5 3"/>
-      <line x1="676" y1="158" x2="748" y2="132" stroke="#64748b" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="2.5 3"/>
-      <line x1="876" y1="74" x2="824" y2="104" stroke="#64748b" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="2.5 3"/>
-
-      <circle cx="686" cy="62" r="3.8" fill="#3b82f6" fill-opacity="0.65"/>
-      <circle cx="676" cy="158" r="3" fill="#0ea5e9" fill-opacity="0.65"/>
-      <circle cx="876" cy="74" r="3.2" fill="#38bdf8" fill-opacity="0.7"/>
-      <circle cx="888" cy="158" r="2.2" fill="#64748b" fill-opacity="0.45"/>
-
-      <!-- Four-point starlight sparkles -->
-      <path d="M852 44 L854 50 L860 52 L854 54 L852 60 L850 54 L844 52 L850 50 Z" fill="#3b82f6" fill-opacity="0.48"/>
-      <path d="M708 176 L709.4 180 L713.4 181.4 L709.4 182.8 L708 186.8 L706.6 182.8 L702.6 181.4 L706.6 180 Z" fill="#0284c7" fill-opacity="0.42"/>
-    </g>
-
-    <!-- Eyebrow pill -->
-    <rect x="44" y="30" width="416" height="25" rx="12.5" fill="#e8f1fc" stroke="#c7dcf6" stroke-width="1"/>
-    <circle cx="58" cy="42.5" r="3" fill="#2563eb"/>
-    <text x="69" y="46.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.7" fill="#1e40af">CASIA&#160;·&#160;ZIDONG TAICHU LARGE MODEL RESEARCH CENTER</text>
-
-    <!-- Editorial Name Line -->
-    <text x="44" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6" fill="#0f172a">Yueqi Zhu<tspan dx="14" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="500" letter-spacing="0" fill="#475569">朱月琪</tspan><tspan dx="14" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="400" letter-spacing="0.2" fill="#64748b">@Moonlitwine</tspan></text>
-
-    <!-- Research Pillar Pills -->
-    <g>
-      <rect x="44" y="128" width="184" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="60" cy="142" r="2.8" fill="#1e3a8a"/>
-      <text x="70" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1e293b">Large Language Models</text>
-
-      <rect x="238" y="128" width="142" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="254" cy="142" r="2.8" fill="#0284c7"/>
-      <text x="264" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1e293b">Computer Vision</text>
-
-      <rect x="390" y="128" width="126" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="406" cy="142" r="2.8" fill="#0f766e"/>
-      <text x="416" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1e293b">Multimodal AI</text>
-    </g>
-
-    <!-- Fine divider -->
-    <line x1="44" y1="178" x2="592" y2="178" stroke="url(#ruleLight)" stroke-width="1"/>
-
-    <!-- Conference Track Line -->
-    <text x="44" y="205" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#475569">AAAI '27&#160;&#160;·&#160;&#160;ACM MM '26&#160;&#160;·&#160;&#160;ACL '26&#160;&#160;·&#160;&#160;ICMR '26&#160;&#160;·&#160;&#160;ICPR '26&#160;&#160;·&#160;&#160;ICIC '26</text>
+  <!-- Subtle fine-line ink crescent & orbital line art on the right (no heavy box, no blue fill) -->
+  <g opacity="0.88">
+    <circle cx="852" cy="96" r="56" stroke="#d4d4d8" stroke-width="0.9"/>
+    <ellipse cx="852" cy="96" rx="82" ry="30" transform="rotate(-18 852 96)" stroke="#a1a1aa" stroke-opacity="0.48" stroke-width="0.9" stroke-dasharray="2.5 4"/>
+    <!-- Delicate fine-line crescent moon -->
+    <path d="M862 56 A38 38 0 1 0 894 118 A30 30 0 1 1 862 56 Z" fill="#f4f4f5" stroke="#52525b" stroke-width="1.15"/>
+    <!-- Subtle starlight accents -->
+    <path d="M896 46 L897.6 51.5 L903 53 L897.6 54.5 L896 60 L894.4 54.5 L889 53 L894.4 51.5 Z" fill="#52525b"/>
+    <path d="M786 128 L787.1 131.5 L790.6 132.6 L787.1 133.7 L786 137.2 L784.9 133.7 L781.4 132.6 L784.9 131.5 Z" fill="#71717a"/>
+    <circle cx="776" cy="70" r="2.2" fill="#71717a"/>
+    <circle cx="918" cy="116" r="1.8" fill="#a1a1aa"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="959" height="235" rx="18" stroke="#d5e1ee" stroke-width="1"/>
+  <!-- Tracked uppercase affiliation kicker (pure typography, no box!) -->
+  <text x="2" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8" fill="#71717a">INSTITUTE OF AUTOMATION, CAS&#160;&#160;·&#160;&#160;ZIDONG TAICHU LARGE MODEL CENTER</text>
+
+  <!-- Editorial Serif Display Name -->
+  <text x="0" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="-0.4" fill="#18181b">Yueqi Zhu<tspan dx="16" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="22" font-weight="300" letter-spacing="1" fill="#71717a">朱月琪</tspan><tspan dx="16" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="400" letter-spacing="0.3" fill="#a1a1aa">@Moonlitwine</tspan></text>
+
+  <!-- Clean Research Focus Line (pure typography, zero pill boxes) -->
+  <text x="2" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.2" fill="#3f3f46">Large Language Models&#160;&#160;·&#160;&#160;Computer Vision&#160;&#160;·&#160;&#160;Multimodal AI</text>
+
+  <!-- Quiet Conference Line -->
+  <text x="2" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4" fill="#71717a">AAAI '27&#160;&#160;/&#160;&#160;ACM MM '26&#160;&#160;/&#160;&#160;ACL '26&#160;&#160;/&#160;&#160;ICMR '26&#160;&#160;/&#160;&#160;ICPR '26&#160;&#160;/&#160;&#160;ICIC '26</text>
+
+  <line x1="0" y1="188" x2="960" y2="188" stroke="url(#botHairLight)" stroke-width="1"/>
 </svg>

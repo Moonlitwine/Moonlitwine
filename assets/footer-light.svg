@@ -1,12 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="68" viewBox="0 0 960 68" fill="none">
-  <defs>
-    <linearGradient id="footBgL" x1="0" y1="0" x2="960" y2="68" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f8fbff"/>
-      <stop offset="50%" stop-color="#f1f6fc"/>
-      <stop offset="100%" stop-color="#f8fbff"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="959" height="67" rx="14" fill="url(#footBgL)" stroke="#dce6f2" stroke-width="1"/>
-  <text x="480" y="30" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#334155">Open to academic discussions &amp; research collaborations in LLMs, Computer Vision, and Multimodal AI</text>
-  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#64748b">Yueqi Zhu  ·  @Moonlitwine  ·  CASIA &amp; BJUT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="62" viewBox="0 0 960 62" fill="none">
+  <!-- Borderless editorial colophon footer -->
+  <line x1="160" y1="8" x2="800" y2="8" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="480" y="32" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#52525b">Open to academic discussions &amp; research collaborations in LLMs, Computer Vision, and Multimodal AI</text>
+  <text x="480" y="51" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#a1a1aa">Yueqi Zhu  ·  @Moonlitwine  ·  CASIA &amp; BJUT</text>
 </svg>
