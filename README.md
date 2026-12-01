@@ -44,7 +44,7 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
   - Rank **1 / 56** · GPA **3.98 / 4.0** (Weighted Avg: **96.69 / 100**)
   - **National Scholarship** — Ranked **3 / 1,412** among undergraduates in the College of Computer Science
   - **Technology Star Nominee** — Ranked **4 / 28,720** university-wide at BJUT
-  - **Xiaomi Scholarship**
+  - **Xiaomi Scholarship** — Ranked **2 / 1,412** among undergraduates in the College of Computer Science
 
 ---
 
