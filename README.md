@@ -136,13 +136,10 @@ My research focuses on **Large Language Models (LLMs)** and **Computer Vision (C
 
 ### ✦ Competitions
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/competitions-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/competitions-light.svg" />
-    <img alt="Competitions & Awards" src="./assets/competitions-light.svg" width="100%" />
-  </picture>
-</p>
+- **China Robotics Competition & RoboCup China Open** · `National First Prize`
+- **RAICOM Robot Developer Competition** · `National First Prize`
+- **China Undergraduate Mathematical Contest in Modeling (CUMCM)** · `Provincial First Prize`
+- **National University Students' Opt-Sci-Tech Competition** *(North China)* · `Provincial Second Prize`
 
 <p align="center">
   <picture>
