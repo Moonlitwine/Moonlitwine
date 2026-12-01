@@ -19,17 +19,17 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 
 <p>
   <a href="https://github.com/Moonlitwine">
-    <img src="https://img.shields.io/badge/GitHub-Moonlitwine-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Moonlitwine-3b6fb6?style=flat-square&labelColor=224473&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://orcid.org/0009-0002-5258-9438">
-    <img src="https://img.shields.io/badge/ORCID-0009--0002--5258--9438-18181b?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" />
+    <img src="https://img.shields.io/badge/ORCID-0009--0002--5258--9438-6d9f35?style=flat-square&labelColor=4b7022&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
   <!-- Uncomment and fill in your preferred public links when ready:
   <a href="https://scholar.google.com/citations?user=YOUR_ID">
-    <img src="https://img.shields.io/badge/Google_Scholar-Profile-18181b?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+    <img src="https://img.shields.io/badge/Google_Scholar-Profile-4a7c9b?style=flat-square&labelColor=315770&logo=googlescholar&logoColor=white" alt="Google Scholar" />
   </a>
   <a href="mailto:your-public-email@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-c86d51?style=flat-square&labelColor=964c36&logo=gmail&logoColor=white" alt="Email" />
   </a>
   -->
 </p>
@@ -51,9 +51,9 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 - **Beijing University of Technology (BJUT)** · `2023.09 – 2027.06`
   <br /><sub>B.Eng. in Internet of Things Engineering · College of Computer Science</sub>
   - Rank **1 / 56** · GPA **3.98 / 4.0** · Weighted Avg **96.69 / 100**
-  - **National Scholarship** `(Rank 3 / 1,412)`
-  - **Xiaomi Scholarship** `(Rank 2 / 1,412)`
-  - **Technology Star Nominee** `(Rank 4 / 28,720, university-wide)`
+  - **National Scholarship** ![Rank 3 / 1,412](https://img.shields.io/badge/Rank-3%20%2F%201%2C412-c86d51?style=flat-square&labelColor=964c36)
+  - **Xiaomi Scholarship** ![Rank 2 / 1,412](https://img.shields.io/badge/Rank-2%20%2F%201%2C412-d48c46?style=flat-square&labelColor=a3682e)
+  - **Technology Star Nominee** ![University-wide 4 / 28,720](https://img.shields.io/badge/University--wide-4%20%2F%2028%2C720-7c5ab0?style=flat-square&labelColor=54397d)
 
 <p align="center">
   <picture>
@@ -128,10 +128,10 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 
 ### ✦ Competitions
 
-- **China Robotics Competition & RoboCup China Open** · `National First Prize`
-- **RAICOM Robot Developer Competition** · `National First Prize`
-- **China Undergraduate Mathematical Contest in Modeling (CUMCM)** · `Provincial First Prize`
-- **National University Students' Opt-Sci-Tech Competition** *(North China)* · `Provincial Second Prize`
+- ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **China Robotics Competition & RoboCup China Open**
+- ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **RAICOM Robot Developer Competition**
+- ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **China Undergraduate Mathematical Contest in Modeling (CUMCM)**
+- ![Provincial 2nd](https://img.shields.io/badge/Provincial_2nd_Prize-2e86ab?style=flat-square) **National University Students' Opt-Sci-Tech Competition** *(North China)*
 
 <p align="center">
   <picture>
@@ -144,13 +144,13 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 ### ✦ Research Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-18181b?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging_Face-18181b?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/OpenCV-18181b?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/LaTeX-18181b?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
+  <img src="https://img.shields.io/badge/Python-3b6fb6?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-c85a48?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging_Face-d49b35?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenCV-6b5b95?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Linux-4a5568?style=flat-square&logo=linux&logoColor=fbbf24" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-c86d51?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/LaTeX-2f8570?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
 </p>
 
 <br />
