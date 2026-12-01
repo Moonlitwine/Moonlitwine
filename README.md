@@ -42,9 +42,9 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 - **Institute of Automation, Chinese Academy of Sciences (CASIA)** · M.S. Student, Zidong Taichu Large Model Research Center
 - **Beijing University of Technology (BJUT)** · B.Eng. in Internet of Things Engineering, College of Computer Science *(2023.09 – 2027.06)*
   - Rank **1 / 56** · GPA **3.98 / 4.0** (Weighted Avg: **96.69 / 100**)
-  - **National Scholarship** — Ranked **3 / 1,412** among undergraduates in the College of Computer Science
-  - **Technology Star Nominee** — Ranked **4 / 28,720** university-wide at BJUT
-  - **Xiaomi Scholarship** — Ranked **2 / 1,412** among undergraduates in the College of Computer Science
+  - **National Scholarship** (Rank **3 / 1,412**)
+  - **Xiaomi Scholarship** (Rank **2 / 1,412**)
+  - **Technology Star Nominee** (Rank **4 / 28,720**, university-wide)
 
 ---
 
