@@ -24,10 +24,10 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
   <a href="https://orcid.org/0009-0002-5258-9438">
     <img src="https://img.shields.io/badge/ORCID-0009--0002--5258--9438-6d9f35?style=flat-square&labelColor=4b7022&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
-  <!-- Uncomment and fill in your preferred public links when ready:
-  <a href="https://scholar.google.com/citations?user=YOUR_ID">
+  <a href="https://scholar.google.com/citations?user=4d-5xLsAAAAJ">
     <img src="https://img.shields.io/badge/Google_Scholar-Profile-4a7c9b?style=flat-square&labelColor=315770&logo=googlescholar&logoColor=white" alt="Google Scholar" />
   </a>
+  <!-- Uncomment and fill in your preferred public email when ready:
   <a href="mailto:your-public-email@example.com">
     <img src="https://img.shields.io/badge/Email-Contact-c86d51?style=flat-square&labelColor=964c36&logo=gmail&logoColor=white" alt="Email" />
   </a>
