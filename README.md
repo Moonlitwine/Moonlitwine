@@ -118,6 +118,11 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 <br /><sub>Kexin Sun, Guo Cheng, **Yueqi Zhu**, Yuan Chang, Yuanpeng He</sub>
 > Proposes a hybrid multi-expert attention fusion network with physical state injection and Ordinal-Aware Loss for multi-actuator building HVAC time-series control.
 
+**7. From Retrieved Papers to Auditable Evidence: Protocol-Constrained RAG for Automated Systematic Literature Reviews**
+<br />![ICIC 2026 Oral](https://img.shields.io/badge/ICIC_2026_Oral-CCF--C-7a6f92?style=flat-square&labelColor=574e6b) [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--981--92--3444--8__19-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1007/978-981-92-3444-8_19)
+<br /><sub>Wanling Chen, Kexin Sun, Jinghan Wen, **Yueqi Zhu**, Juan Fang</sub>
+> Uses a review protocol to screen studies and builds an **evidence matrix** that links claims in a generated systematic review to the studies that support them.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -128,11 +133,13 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 
 ### ✦ Competitions
 
-- ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **China Robotics Competition & RoboCup China Open**
+- ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **China Robotics Competition & RoboCup China Open**<sup>&#42;</sup>
 - ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **RAICOM Robot Developer Competition**
-- ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **China Undergraduate Mathematical Contest in Modeling (CUMCM)**
-- ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **2026 iCAN Innovation and Entrepreneurship Competition** *(Beijing Division, Team Captain)*
-- ![Provincial 2nd](https://img.shields.io/badge/Provincial_2nd_Prize-2e86ab?style=flat-square) **National University Students' Opt-Sci-Tech Competition** *(North China)*
+- ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **China Undergraduate Mathematical Contest in Modeling (CUMCM)**<sup>&#42;</sup>
+- ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **2026 iCAN Innovation and Entrepreneurship Competition**<sup>&#42;</sup> *(Beijing Division)*
+- ![Provincial 2nd](https://img.shields.io/badge/Provincial_2nd_Prize-2e86ab?style=flat-square) **National University Students' Opt-Sci-Tech Competition**<sup>&#42;</sup> *(North China)*
+
+<sub>&#42; Team captain</sub>
 
 <p align="center">
   <picture>
