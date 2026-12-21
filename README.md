@@ -71,7 +71,7 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 - **China Mobile Group Design Institute, Beijing Branch (CMDI)** · `2026.07 – 2026.08`
   <br /><sub>Intern · Production Technology Department</sub>
   - Engineering internship in the Production Technology Department.
-- **Computing Center, Peking University (PKU)** · `2025.09 – 2026.01`
+- **Computing Center, Peking University (PKU)** · `2025.08 – 2026.01`
   <br /><sub>Research Assistant</sub>
   - Conducted **GUI-Agent** research enabling LLM-driven remote desktop keyboard/mouse control, with system integration and responsiveness optimization.
 - **Beijing Academy of Science and Technology (BJAST)** · `2025.07 – 2025.08`
@@ -131,6 +131,7 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 - ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **China Robotics Competition & RoboCup China Open**
 - ![National 1st](https://img.shields.io/badge/National_1st_Prize-c86d51?style=flat-square) **RAICOM Robot Developer Competition**
 - ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **China Undergraduate Mathematical Contest in Modeling (CUMCM)**
+- ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **2026 iCAN Innovation and Entrepreneurship Competition** *(Beijing Division, Team Captain)*
 - ![Provincial 2nd](https://img.shields.io/badge/Provincial_2nd_Prize-2e86ab?style=flat-square) **National University Students' Opt-Sci-Tech Competition** *(North China)*
 
 <p align="center">
