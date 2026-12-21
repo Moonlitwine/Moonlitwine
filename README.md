@@ -109,12 +109,12 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 > Builds a 30-task distributed coordination benchmark evaluating communication-to-reasoning bottlenecks in multi-agent LLM systems under information silos.
 
 **5. TGLN-Cascade: A Knowledge Graph Completion Framework Fusing Tanh-Gated Transformer and Cascade Rerankers**
-<br />![ICPR 2026](https://img.shields.io/badge/ICPR_2026-CCF--C-5b7a94?style=flat-square&labelColor=3e566b) ![2nd Author](https://img.shields.io/badge/2nd_Author-b5895a?style=flat-square)
+<br />![ICPR 2026](https://img.shields.io/badge/ICPR_2026-CCF--C-5b7a94?style=flat-square&labelColor=3e566b) ![2nd Author](https://img.shields.io/badge/2nd_Author-b5895a?style=flat-square) [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--032--31397--3__38-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1007/978-3-032-31397-3_38)
 <br /><sub>Guo Cheng, **Yueqi Zhu**, Kexin Sun, Yongkang Zhang, Mingxia Gao</sub>
 > Designs a three-stage Knowledge Graph Completion pipeline combining structural recall, semantic reranking, and LLM multi-expert reasoning for long-tail relation prediction.
 
 **6. HEAF-Net with OALoss: A Hybrid Expert Attention Fusion Network for Ordinal Multi-Actuator Time Series Control**
-<br />![ICIC 2026 Oral](https://img.shields.io/badge/ICIC_2026_Oral-CCF--C-7a6f92?style=flat-square&labelColor=574e6b)
+<br />![ICIC 2026 Oral](https://img.shields.io/badge/ICIC_2026_Oral-CCF--C-7a6f92?style=flat-square&labelColor=574e6b) [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--981--92--3441--7__28-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1007/978-981-92-3441-7_28)
 <br /><sub>Kexin Sun, Guo Cheng, **Yueqi Zhu**, Yuan Chang, Yuanpeng He</sub>
 > Proposes a hybrid multi-expert attention fusion network with physical state injection and Ordinal-Aware Loss for multi-actuator building HVAC time-series control.
 
