@@ -99,7 +99,7 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 > Introduces **HSS-Net**, pairing Mamba-based Hybrid State Space Blocks with a Texture-Aware Gated Module for lightweight, unified restoration across rain, snow, and haze.
 
 **3. MESS: Deep Reasoning and Multimodal Agentic Framework for Evolutionary Survey Synthesis**
-<br />![ACM MM 2026](https://img.shields.io/badge/ACM_MM_2026-CCF--A-7c5ab0?style=flat-square&labelColor=54397d) [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3767308.3835209-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1145/3767308.3835209)
+<br />![ACM MM 2026](https://img.shields.io/badge/ACM_MM_2026-CCF--A-7c5ab0?style=flat-square&labelColor=54397d) [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3767308.3835209-4a7c9b?style=flat-square&labelColor=315770)](https://doi.org/10.1145/3767308.3835209) [![Code](https://img.shields.io/badge/Code-MESS-2d3748?style=flat-square&labelColor=1a202c&logo=github&logoColor=white)](https://github.com/Liu-726/MESS/tree/main/MESS/MESS)
 <br /><sub>Yinqi Liu, Yongkang Zhang, **Yueqi Zhu**, Ruyi Feng, Yutong Shen, Yidong Wang, Cunxiang Wang, Yangning Li, Yinghui Li</sub>
 > Presents **MESS**, a multimodal agentic framework constructing evolutionary paper chains and deep reasoning workflows for automated academic survey synthesis.
 
