@@ -138,7 +138,6 @@ My research spans **Large Language Models (LLMs)** and **Computer Vision (CV)**,
 - ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **China Undergraduate Mathematical Contest in Modeling (CUMCM)**<sup>&#42;</sup>
 - ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **2026 iCAN Innovation and Entrepreneurship Competition**<sup>&#42;</sup> *(Beijing Division)*
 - ![Provincial 1st](https://img.shields.io/badge/Provincial_1st_Prize-3b6fb6?style=flat-square) **2026 Challenge Cup Business Plan Competition** *(Beijing, “青智未来” Special Track)*
-  <br /><sub>Core team member on **栓影智析**, a system that uses vision-language reasoning to help specialists jointly assess acute and chronic pulmonary embolism.</sub>
 - ![Provincial 2nd](https://img.shields.io/badge/Provincial_2nd_Prize-2e86ab?style=flat-square) **National University Students' Opt-Sci-Tech Competition**<sup>&#42;</sup> *(North China)*
 
 <sub>&#42; Team captain</sub>
